@@ -1,0 +1,421 @@
+/*
+Theme Name:   Seafood Social East
+Theme URI:    seafood-social-east.com
+Author:       Gerald Vicks
+Author URI:   http://ae-lab.io
+Description:  Seafood Restaurant Website theme for Seafood Social East.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: seafood-social-east
+Tags: seafood, non-seafood, drinks, alcoholic, non-alcoholic, dessert, delivery, pickup, dining
+*/
+
+/* BLACK I */
+/* #1e272e */
+
+/* BLACK II */
+/* #0e1317 */
+
+/* WHITE  */
+/* #f7f7f7 */
+
+/* NAVY I  */
+/* #1e272e */
+
+/* NAVY II */
+/* #192a56 */
+
+/* GREY */
+/* #8892a0 */
+
+/* FONTS */
+
+/* 
+font-family: 'Arvo', serif;
+font-family: 'Merriweather', serif;
+font-family: 'Montserrat', sans-serif;
+font-family: 'Playfair Display', serif;
+font-family: 'Poppins', sans-serif;
+ */
+ 
+ 
+/* 
+
+Sunday      11:00AM - 11:00PM
+Monday      Closed
+Tuesday     11:00AM - 11:00PM
+Wednesday   11:00AM - 11:00PM
+Thursday    11:00AM - 11:00PM
+Friday      11:00AM - 11:00PM
+Saturday    11:00AM - 11:00PM
+
+(678) 404 5267
+4943 Snapfinger Woods Dr
+Decatur, Georgia 30035
+
+*/
+ 
+/* CSS RESET */
+@import "css/reset.css";
+@import "menu.css";
+
+.lobster-regular, .heading {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lobster-two-regular, .heading-2 {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lobster-two-bold, .heading-bold {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lobster-two-regular-italic, .heading-italic {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lobster-two-bold-italic, .heading-bold-italic {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+.philosopher-regular, .serif {
+  font-family: "Philosopher", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.philosopher-bold, .serif-bold {
+  font-family: "Philosopher", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.philosopher-regular-italic, .serif-italic {
+  font-family: "Philosopher", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.philosopher-bold-italic, .serif-bold-italic {
+  font-family: "Philosopher", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+
+.nunito, .sans {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* .nunito-<uniquifier> {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+.nunito-sans, .sans-bold {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+}
+
+/* .nunito-sans-<uniquifier> {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+} */
+
+.cormorant-garamond, .serif-2 {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* .cormorant-garamond-<uniquifier> {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+
+.inter, .copyright{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* .inter-<uniquifier> {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+.inter-tight, .copyright-cond {
+  font-family: "Inter Tight", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* .inter-tight-<uniquifier> {
+  font-family: "Inter Tight", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+.spacer{
+  width:100%;
+  height:3em;
+  display: block;
+  position: relative;
+  clear:both;
+  padding-top:1em;
+  padding-bottom:1em;
+}
+
+.spacer-2{
+  width:100%;
+  height:6em;
+  display: block;
+  position: relative;
+  clear:both;
+  padding-top:2em;
+  padding-bottom:2em;
+}
+
+.spacer-3{
+  width:100%;
+  height:9em;
+  display: block;
+  position: relative;
+  clear:both;
+  padding-top:3em;
+  padding-bottom:3em;
+}
+
+
+.spacer-4{
+  width:100%;
+  height:12em;
+  display: block;
+  position: relative;
+  clear:both;
+  padding-top:4em;
+  padding-bottom:4em;
+}
+.b-shadow-inset {
+  box-shadow: inset 0 0 5rem rgba(0, 0, 0, .5);
+}
+.b-shadow-20-20-10 {
+  box-shadow: 20px 20px 10px rgba(0, 0, 0, .5);
+}
+.bg-dark-60 {
+  background-color:rgba(0,0,0,.60);
+  
+}
+
+
+
+.bg-glass-light {
+  background: rgba(255, 255, 255, 0.6); /* Slight transparency for glass effect */
+  backdrop-filter: blur(10px); /* Frosted glass blur */
+  -webkit-backdrop-filter: blur(10px); /* Frosted glass blur for Safari */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border for definition */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.06); /* Soft shadow */
+  padding: 1.5rem; /* Bootstrap-like padding */
+}
+
+.bg-glass-dark {
+  background: rgba(18, 18, 18, 0.6); /* Dark transparency */
+  backdrop-filter: blur(10px); /* Frosted glass blur */
+  -webkit-backdrop-filter: blur(10px); /* Frosted glass blur for Safari */
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle lighter border for dark mode */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2); /* Darker shadow */
+  padding: 1.5rem; /* Bootstrap-like padding */
+}
+
+
+.bg-thin-glass-light {
+  background: rgba(255, 255, 255, 0.3); /* Slight transparency for glass effect */
+  backdrop-filter: blur(10px); /* Frosted glass blur */
+  -webkit-backdrop-filter: blur(10px); /* Frosted glass blur for Safari */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border for definition */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.06); /* Soft shadow */
+  padding: 1.5rem; /* Bootstrap-like padding */
+}
+
+.bg-thin-glass-dark {
+  background: rgba(18, 18, 18, 0.3); /* Dark transparency */
+  backdrop-filter: blur(10px); /* Frosted glass blur */
+  -webkit-backdrop-filter: blur(10px); /* Frosted glass blur for Safari */
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle lighter border for dark mode */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2); /* Darker shadow */
+  padding: 1.5rem; /* Bootstrap-like padding */
+}
+
+
+hr{border-color:#fff !important;}
+
+.apex{z-index:99999;}
+.z-index-0 { z-index: 0; }
+.z-index-1 { z-index: 1; }
+.z-index-2 { z-index: 2; }
+.z-index-3 { z-index: 3; }
+.z-index-4 { z-index: 4; }
+.z-index-5 { z-index: 5; }
+.z-index-auto { z-index: auto; }
+
+.bg-black-2{background-color:#0e1317 !important;}
+.text-black-2{color:#0e1317 !important;}
+.text-grey,.text-gray{color:#8892a0;}
+.bg-navy-2{
+  background-color: #192a56 !important;
+}
+html {
+  overflow-x: hidden;
+}
+html,
+html body {
+  height:100%;
+  margin:0;
+  background-color: #121212 !important;
+font-family: 'Merriweather', serif !important;
+}
+html,
+html body,
+.nav li a {
+  color: #f7f7f7 !important;
+}
+
+.mobile-nav .nav.nav-pills li a:hover {
+  text-decoration: none;
+}
+a:hover button {
+  text-decoration: none !important;
+}
+
+/* Sticky Footer: */
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+
+#wrapper {
+min-height: 100vh; 
+position:relative;
+margin-bottom: 3em;
+}
+
+.cover {
+  min-height: 100vh; /* This ensures that cover is at least the height of the viewport */
+  /* Other styles for .cover */
+}
+
+/* Index Cover Transparent Overlay Pattern for Text on IMG */
+.cover::before {
+  mix-blend-mode: multiply;
+  content: "";
+  opacity: 45%;
+background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg width='6' height='6' viewBox='0 0 6 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23000000' fill-opacity='1' fill-rule='evenodd'%3E%3Cpath d='M5 0h1L0 6V5zM6 5v1H5z'/%3E%3C/g%3E%3C/svg%3E");   width: 100%;
+    height: 100vh;
+    position: absolute !important;
+    z-index: 2;
+}
+
+/* Menu Page Price Spacers */
+
+.lg-menu-spacer,.md-menu-spacer,.sm-menu-spacer{ border-bottom:3px white dotted; display:inline-block;}
+.lg-menu-spacer{width:10em;}
+.md-menu-spacer{width:8em;}
+.sm-menu-spacer{width:4em;}
+
+/* Reservation Page White Text */
+
+label.gform-field-label.gform-field-label, .gform-body legend, .gfield_description {
+    color: white !important;
+    font-size: 1.1em;
+}
+
+.order-table, .order-table tr, .order-table td{border:2px white solid; padding:10px;}
+
+.order-table {border-radius: 10px;}
+.order-table label {font-size:1.4em; font-weight: bolder; }
+
+.course-set .row:nth-of-type(even) {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+}
+
+/* .page-header{} */
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5em; /* space between lines and text */
+  font-size: 2.5rem;
+  position: relative;
+  text-align: center;
+}
+
+.page-header::before,
+.page-header::after {
+  content: "";
+  flex: 1; /* makes the line grow to fill available space */
+  height: 40px;
+  background-image:url('img/wave-heading.svg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  max-width: 3em;
+  margin-top:15px;
+}
+
+.page-header::after {
+  transform: scaleX(-1); /* flips the line */
+}
+
+.menu-view {
+  transition: opacity 0.2s ease-in-out;
+}
+
+
+
+
+
+                      

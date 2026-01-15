@@ -1,0 +1,102 @@
+/* Vertical button column styles */
+ul.menu-list {
+  width: 5em;
+  min-height: 80vh;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+background-color:  #020b3a; 
+    border-radius: 0.5em;
+  overflow: hidden;
+}
+
+/* Remove default list styling */
+ul.menu-list li {
+  list-style: none;
+
+}
+
+ul li a:hover {
+  text-decoration: none;
+}
+
+/* Unified menu button design */
+.menu-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 4.5em;
+  width: 100%;
+  text-decoration: none;
+  font-size: 0.75em;
+
+  text-align: center;
+  border-radius: 0;
+  transition: background 0.2s, filter 0.2s;
+}
+
+.menu-btn i {
+  font-size: 1.5em;
+  margin-bottom: 0.25em;
+}
+
+ul li a.menu-btn {
+width:100%;
+min-height:65px;
+
+}
+
+.menu-btn span {
+  display: block;
+  line-height: 1;
+}
+
+/* Blue tone gradient */
+ul li:nth-of-type(2)  a.menu-btn  { background-color: #020b3a; } /* Darkest */
+ul li:nth-of-type(3)  a.menu-btn  { background-color: #03124b; }
+ul li:nth-of-type(4)  a.menu-btn  { background-color: #04185e; }
+ul li:nth-of-type(5)  a.menu-btn  { background-color: #052271; }
+ul li:nth-of-type(6)  a.menu-btn  { background-color: #072e8a; }
+ul li:nth-of-type(7)  a.menu-btn  { background-color: #083ca5; }
+ul li:nth-of-type(8)  a.menu-btn  { background-color: #0a47b8; }
+ul li:nth-of-type(9)  a.menu-btn  { background-color: #0a58ca; }
+ul li:nth-of-type(10) a.menu-btn  { background-color: #0d6efd; } /* Lightest */
+
+
+/* Optional hover effect */
+.menu-btn:hover {
+  filter: brightness(1.15);
+}
+
+
+.menu-nav {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.menu-nav.show-nav {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+
+/* Normal full height menu styles stay as they are */
+
+@media (max-height: 650px) {
+  .menu-nav {
+    display:none;
+  }
+  
+}
+
+@media (min-height: 651px) {
+  .mobile-menu-nav {
+    display:none !important;
+  }
+}
+
+
+
+
